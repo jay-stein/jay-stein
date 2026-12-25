@@ -4,7 +4,7 @@ Melbourne-based **AI and Machine Learning Specialist**. I build fast, practical 
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-mr--jay--stein-0A66C2?logo=linkedin&logoColor=white)](https://linkedin.com/in/mr-jay-stein)
 
-**Jump to:** [🔮 Forecasting](#-forecasting--simulation) · [📊 Data](#-data--dashboards) · [🎮 Games](#-maps--games) · [🤖 AI](#-ai) · [🗄️ Archive](#%EF%B8%8F-archive)
+**Jump to:** [🔮 Forecasting](#-forecasting--simulation) · [📊 Data](#-data--dashboards) · [🎮 Games](#-maps--games) · [🤖 AI](#-ai) · [🌳 Family](#-family-history) · [🗄️ Archive](#%EF%B8%8F-archive)
 
 ## 🔮 Forecasting & simulation
 
@@ -84,6 +84,23 @@ Melbourne-based **AI and Machine Learning Specialist**. I build fast, practical 
 <h3>📚 LightRAG PDF Q&amp;A</h3>
 <p>Ask questions across PDFs and explore the knowledge graph</p>
 <p><a href="https://github.com/jay-stein/merlin-lightrag"><img src="https://img.shields.io/badge/Code-30363d?style=for-the-badge" alt="Code"></a></p>
+</td>
+</tr>
+</table>
+
+## 🌳 Family history
+
+<table>
+<tr>
+<td width="50%" valign="top">
+<h3>🇬🇧 The Barnett Family</h3>
+<p>From the East End to Perth</p>
+<p><a href="https://jay-stein.github.io/barnett-family/"><img src="https://img.shields.io/badge/▶_Open-2ea44f?style=for-the-badge" alt="Open"></a> <a href="https://github.com/jay-stein/barnett-family"><img src="https://img.shields.io/badge/Code-30363d?style=for-the-badge" alt="Code"></a></p>
+</td>
+<td width="50%" valign="top">
+<h3>📜 Finkelstein &amp; Lederer Family</h3>
+<p>Family trees, life stories and research</p>
+<p><a href="https://jay-stein.github.io/finkelstein-lederer-family/"><img src="https://img.shields.io/badge/▶_Open-2ea44f?style=for-the-badge" alt="Open"></a> <a href="https://github.com/jay-stein/finkelstein-lederer-family"><img src="https://img.shields.io/badge/Code-30363d?style=for-the-badge" alt="Code"></a></p>
 </td>
 </tr>
 </table>
